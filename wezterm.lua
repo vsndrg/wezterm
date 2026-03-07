@@ -83,7 +83,7 @@ config.enable_scroll_bar = false
 config.scrollback_lines = 1000
 
 -- ─── Terminal ────────────────────────────────────────────────────────────────
-config.term = 'xterm-256color'
+config.term = 'wezterm'
 
 -- ─── Option / Alt key → Esc+ (iTerm2: Option Key Sends = Esc+) ───────────────
 config.send_composed_key_when_left_alt_is_pressed  = false
